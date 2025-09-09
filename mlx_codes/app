@@ -1,0 +1,21 @@
+#!/bin/bash
+
+DIR="$(cd "$(dirname "$0")" && pwd)"
+
+cd "$DIR"
+
+# source /opt/miniconda3/bin/activate base
+
+uvicorn host_qwen_model:app --host 0.0.0.0 --port 8051 --reload &
+UVICORN_PID=$!
+
+sleep 5
+echo "Started uvicorn with PID $UVICORN_PID"
+
+
+python3 ../edge_side_codes/yolo_vid_fast.py
+
+echo "yolo 화면 꺼짐. fast api도 꺼집니다"
+kill $UVICORN_PID
+
+echo "종료"

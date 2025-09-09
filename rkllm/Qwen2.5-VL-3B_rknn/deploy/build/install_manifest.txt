@@ -1,0 +1,6 @@
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/./imgenc
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/./llm
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/./demo
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/lib/librknnrt.so
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/lib/librkllmrt.so
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/install/demo_Linux_aarch64/./demo.jpg

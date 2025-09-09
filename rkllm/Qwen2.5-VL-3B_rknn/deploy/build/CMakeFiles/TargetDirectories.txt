@@ -1,0 +1,9 @@
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/imgenc.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/llm.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/demo.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/edit_cache.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/rebuild_cache.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/list_install_components.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/install.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/install/local.dir
+/data1/sooanp/rknn-llm/examples/Qwen2.5-VL-3B_rknn/deploy/build/CMakeFiles/install/strip.dir
